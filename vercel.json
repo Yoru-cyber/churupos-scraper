@@ -1,0 +1,15 @@
+{
+    "version": 2,
+    "rewrites": [
+        {
+            "source": "/api/(.*)",
+            "destination": "/api"
+        }
+    ],
+    "crons": [
+        {
+            "path": "/api/v1/rate/bcv/update",
+            "schedule": "0 13,20 * * 1-5"
+        }
+    ]
+}
